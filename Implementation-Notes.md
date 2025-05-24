@@ -62,8 +62,7 @@ positions
 7. Set up Tetris scene with various pieces falling into thin container
 
 # References
-* Ericson, C. (2005). Real-Time Colli]
-sion Detection. Basic Primitive Tests (pp. 165-166, 167-168). *Morgan Kaufmann*
-* Muller, M., Heidelberger, B., Teschner, M., & Gross, M. (2005). Meshless deformations based on shape matching. ACM SIGGRAPH 2005 Papers. https://doi.org/10.1145/1186822.10732163
+* Ericson, C. (2005). Real-Time Collision Detection. Basic Primitive Tests (pp. 165-166, 167-168). *Morgan Kaufmann*
+* Muller, M., Heidelberger, B., Teschner, M., & Gross, M. (2005). Meshless deformations based on shape matching. ACM SIGGRAPH 2005 Papers. https://doi.org/10.1145/1073204.1073216
 * Environment map `pisa.hdr` from University of Souther California, https://vgl.ict.usc.edu/Data/HighResProbes/
 * Diagonalization code https://stackoverflow.com/questions/4372224/fast-method-for-computing-3x3-symmetric-matrix-spectral-decomposition## Implementation
